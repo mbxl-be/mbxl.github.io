@@ -6,3 +6,5 @@ relative_links:
 include:
   - PRIVACY_POLICY.md
   - TERMS_OF_SERVICE.md
+  - DELETE_DATA.md
+  - DELETE_ACCOUNT.md

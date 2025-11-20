@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last Updated:** 20/11/2025
+**Last Updated:** November 2025
 
 ## Introduction
 
